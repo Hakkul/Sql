@@ -28,3 +28,14 @@ CREATE TABLE pesanan (
     FOREIGN KEY (id_pelanggan) REFERENCES pelanggan(id_pelanggan),
     FOREIGN KEY (id_buku) REFERENCES buku(id_buku)
 );
+
+-- Menbambah data buku
+INSERT INTO buku
+(id_buku, judul, penulis, harga, stok)
+VALUES
+('Cantik itu luka', 'Eka kurniawan', 80000, 5),
+('Laut bercerita', 'Leila S. Chudore', 90000, 4),
+('Cantik itu luka', 'Eka kurniawan', 80000, 5),
+('Cantik itu luka', 'Eka kurniawan', 80000, 5),
+('Cantik itu luka', 'Eka kurniawan', 80000, 5);
+
