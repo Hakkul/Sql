@@ -45,3 +45,9 @@ VALUES
 ('Budi Santoso', 'budi@email.com', '081234567890'),
 ('Siti Aminah', 'siti@email.com', '085678901234'),
 ('Andi Wijaya', 'andi@email.com', '082112345678');
+
+-- Menambha data pesanan
+INSERT INTO pesanan (id_pelanggan, id_buku, tanggal_pesanan, jumlah)
+VALUES
+(1, 2, '2026-12-23', 3),
+(2, 1, '2026-12-23', 1);
