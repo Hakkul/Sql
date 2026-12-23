@@ -51,3 +51,14 @@ INSERT INTO pesanan (id_pelanggan, id_buku, tanggal_pesanan, jumlah)
 VALUES
 (1, 2, '2026-12-23', 3),
 (2, 1, '2026-12-23', 1);
+
+-- pemfilteran harga
+-- Dari termurah ke termahal
+SELECT * FROM buku
+WHERE harga >= 50000
+ORDER BY harga ASC;
+
+-- Dari termahal ke termurah
+SELECT * FROM buku
+WHERE harga >= 50000
+ORDER BY harga DESC;
