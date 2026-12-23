@@ -67,3 +67,7 @@ ORDER BY harga DESC;
 UPDATE buku
 SET stok = 10
 WHERE id_buku = 1;
+
+-- Mengahpus buku berdasarkan id
+delete from buku
+where id_buku = 1;
