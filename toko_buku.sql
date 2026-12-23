@@ -39,3 +39,9 @@ VALUES
 ('Cantik itu luka', 'Eka kurniawan', 80000, 5),
 ('Cantik itu luka', 'Eka kurniawan', 80000, 5);
 
+-- Menambah pelangggan
+INSERT INTO pelanggan (nama, email, no_hp)
+VALUES
+('Budi Santoso', 'budi@email.com', '081234567890'),
+('Siti Aminah', 'siti@email.com', '085678901234'),
+('Andi Wijaya', 'andi@email.com', '082112345678');
