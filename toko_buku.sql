@@ -62,3 +62,8 @@ ORDER BY harga ASC;
 SELECT * FROM buku
 WHERE harga >= 50000
 ORDER BY harga DESC;
+
+-- update buku sesuai dengan id buku
+UPDATE buku
+SET stok = 10
+WHERE id_buku = 1;
